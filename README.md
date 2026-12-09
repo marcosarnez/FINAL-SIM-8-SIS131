@@ -321,6 +321,7 @@ La hoja **Estadísticas** calcula en cada ejecución el Hit Rate de cada nivel, 
 simulador/SIM-8_Simulador_CPU.xlsm   simulador final (v3.0-final)
 simulador/vba/                       módulos VBA exportados (solo lectura)
 docs/                                portal web (GitHub Pages)
+cuantica/                            módulo cuántico: Qiskit + AerSimulator
 parcial2/                            versión del segundo parcial (histórico)
 assets/                              logo del equipo
 ```
@@ -346,3 +347,7 @@ Son 16 cápsulas de menos de 5 minutos, organizadas en 8 pares (teoría + práct
 | 6 | ISA y editor CRUD |
 | 7 | Kanban y Gitflow |
 | 8 | Computación cuántica y Qiskit |
+
+## Módulo cuántico
+
+El script [`cuantica/circuitos_cuanticos.py`](cuantica/README.md) simula en AerSimulator tres circuitos de Qiskit (superposición, compuertas de Pauli y estado de Bell), dibuja cada circuito y guarda su histograma.
