@@ -5,25 +5,25 @@ window.PARES = [
   {
     es: "Von Neumann, registros y ciclo canónico",
     en: "Von Neumann, registers and the canonical cycle",
-    teoria:   { yt: "", es: "Modelo Von Neumann, registros y las 4 fases", en: "Von Neumann model, registers and the 4 phases" },
+    teoria:   { yt: "pR-JS8rdjdg", es: "Modelo Von Neumann, registros y las 4 fases", en: "Von Neumann model, registers and the 4 phases" },
     practica: { yt: "", es: "Una instrucción aritmética paso a paso: PC, IR, ALU y registros", en: "An arithmetic instruction step by step: PC, IR, ALU and registers" }
   },
   {
     es: "Buses del sistema, buffers tri-estado y micro-palabra",
     en: "System buses, tri-state buffers and the control word",
-    teoria:   { yt: "", es: "Buses de datos, dirección y control; High-Z y micro-palabra", en: "Data, address and control buses; High-Z and the control word" },
+    teoria:   { yt: "vodcoZNX58A", es: "Buses de datos, dirección y control; High-Z y micro-palabra", en: "Data, address and control buses; High-Z and the control word" },
     practica: { yt: "", es: "Transferencias por bus: buffers activos vs High-Z", en: "Bus transfers: active buffers vs High-Z" }
   },
   {
     es: "Jerarquía de caché multinivel (L1I, L1D, L2)",
     en: "Multi-level cache hierarchy (L1I, L1D, L2)",
-    teoria:   { yt: "", es: "Localidad, L1I/L1D de 8 B y L2 unificada de 32 B", en: "Locality, 8 B L1I/L1D and a unified 32 B L2" },
+    teoria:   { yt: "M3K-W1fw1PQ", es: "Localidad, L1I/L1D de 8 B y L2 unificada de 32 B", en: "Locality, 8 B L1I/L1D and a unified 32 B L2" },
     practica: { yt: "", es: "Un bucle en el simulador: primer Miss, Hits y Hit Rate", en: "A loop in the simulator: first Miss, Hits and Hit Rate" }
   },
   {
     es: "Memoria física vs virtual y Page Fault",
     en: "Physical vs virtual memory and Page Fault",
-    teoria:   { yt: "", es: "16 páginas de 32 B sobre 8 marcos, bits P/Dirty y swap", en: "16 pages of 32 B over 8 frames, P/Dirty bits and swap" },
+    teoria:   { yt: "oPQikVI0sEM", es: "16 páginas de 32 B sobre 8 marcos, bits P/Dirty y swap", en: "16 pages of 32 B over 8 frames, P/Dirty bits and swap" },
     practica: { yt: "", es: "Provocando un Page Fault: desalojo y recarga", en: "Triggering a Page Fault: eviction and reload" }
   },
   {
