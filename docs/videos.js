@@ -6,7 +6,7 @@ window.PARES = [
     es: "Von Neumann, registros y ciclo canónico",
     en: "Von Neumann, registers and the canonical cycle",
     teoria:   { yt: "pR-JS8rdjdg", es: "Modelo Von Neumann, registros y las 4 fases", en: "Von Neumann model, registers and the 4 phases" },
-    practica: { yt: "", es: "Una instrucción aritmética paso a paso: PC, IR, ALU y registros", en: "An arithmetic instruction step by step: PC, IR, ALU and registers" }
+    practica: { yt: "Ejvjwnyqh0A", es: "Una instrucción aritmética paso a paso: PC, IR, ALU y registros", en: "An arithmetic instruction step by step: PC, IR, ALU and registers" }
   },
   {
     es: "Buses del sistema, buffers tri-estado y micro-palabra",
