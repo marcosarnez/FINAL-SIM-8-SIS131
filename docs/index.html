@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIM-8 · Cochi al Horno · SIS-131 UCB</title>
+<meta name="description" content="SIM-8: simulador educativo de CPU de 8 bits en Excel/VBA con buses tri-estado, caché L1/L2, memoria virtual y E/S mapeada. Proyecto final SIS-131, UCB Santa Cruz.">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ MEMBRETE ============ -->
+<header class="membrete">
+  <div class="wrap membrete-in">
+    <div class="uni">
+      <strong>Universidad Católica Boliviana «San Pablo»</strong>
+      <span>Sede Santa Cruz · <span lang="es">Ingeniería de Sistemas</span><span lang="en">Systems Engineering</span></span>
+    </div>
+    <div class="catedra">
+      <strong>SIS-131 · <span lang="es">Arquitectura de Computadoras</span><span lang="en">Computer Architecture</span></strong>
+      <span><span lang="es">Docente</span><span lang="en">Professor</span>: Ing. Paulo César Loayza Carrasco · <span lang="es">Semestre</span><span lang="en">Term</span> II-2026</span>
+    </div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<nav class="menu">
+  <div class="wrap menu-in">
+    <a href="#inicio" class="marca"><img src="assets/logo.jpg" alt="">Cochi al Horno</a>
+    <div class="links">
+      <a href="#simulador"><span lang="es">Simulador</span><span lang="en">Simulator</span></a>
+      <a href="#videos"><span lang="es">Vídeos</span><span lang="en">Videos</span></a>
+      <a href="#arquitectura"><span lang="es">Arquitectura</span><span lang="en">Architecture</span></a>
+      <a href="#equipo"><span lang="es">Equipo</span><span lang="en">Team</span></a>
+      <a href="#recursos"><span lang="es">Recursos</span><span lang="en">Resources</span></a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="inicio" class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="kicker"><span lang="es">Regalo a la comunidad académica</span><span lang="en">A gift to the academic community</span></p>
+      <h1>SIM-8</h1>
+      <p class="lead">
+        <span lang="es">Un simulador de CPU de 8 bits hecho en Excel/VBA para <em>ver</em> cómo funciona un computador por dentro: buses tri-estado, micro-palabra de control de 24 señales, caché L1/L2, memoria virtual paginada y E/S mapeada en memoria. Libre para cualquier estudiante o docente del mundo.</span>
+        <span lang="en">An 8-bit CPU simulator built in Excel/VBA to <em>see</em> how a computer works inside: tri-state buses, a 24-signal control word, L1/L2 cache, paged virtual memory and memory-mapped I/O. Free for any student or teacher in the world.</span>
+      </p>
+      <div class="cta">
+        <a class="btn oro" href="https://github.com/marcosarnez/FINAL-SIM-8-SIS131/raw/main/simulador/SIM-8_Simulador_CPU.xlsm"><span lang="es">Descargar simulador (.xlsm)</span><span lang="en">Download simulator (.xlsm)</span></a>
+        <a class="btn" href="#videos"><span lang="es">Ver los 16 vídeos</span><span lang="en">Watch the 16 videos</span></a>
+      </div>
+    </div>
+    <img class="hero-logo" src="assets/logo.jpg" alt="Logo del equipo Cochi al Horno">
+  </div>
+</section>
+
+<!-- ============ SIMULADOR ============ -->
+<section id="simulador" class="wrap">
+  <h2><span lang="es">El simulador en cifras</span><span lang="en">The simulator at a glance</span></h2>
+  <div class="cifras">
+    <div><b>8</b><span lang="es">bits de datos · AX BX CX DX</span><span lang="en">data bits · AX BX CX DX</span></div>
+    <div><b>24</b><span lang="es">señales en la micro-palabra</span><span lang="en">control-word signals</span></div>
+    <div><b>512 B</b><span lang="es">memoria virtual · 16 páginas</span><span lang="en">virtual memory · 16 pages</span></div>
+    <div><b>256 B</b><span lang="es">RAM física · 8 marcos</span><span lang="en">physical RAM · 8 frames</span></div>
+    <div><b>3</b><span lang="es">cachés: L1I 8 B · L1D 8 B · L2 32 B</span><span lang="en">caches: L1I 8 B · L1D 8 B · L2 32 B</span></div>
+    <div><b>19</b><span lang="es">mnemónicos en la ISA (13 + 6 extra)</span><span lang="en">ISA mnemonics (13 + 6 extra)</span></div>
+  </div>
+  <div class="tarjetas">
+    <article>
+      <h3><span lang="es">Paso a paso</span><span lang="en">Step by step</span></h3>
+      <p><span lang="es">Ejecuta por micro-paso, por instrucción o en continuo. Cada micro-paso enciende sus señales y muestra qué buffer conduce cada bus.</span><span lang="en">Run by micro-step, by instruction or continuously. Each micro-step lights its signals and shows which buffer drives each bus.</span></p>
+    </article>
+    <article>
+      <h3><span lang="es">Editor CRUD</span><span lang="en">CRUD editor</span></h3>
+      <p><span lang="es">Crea, abre, guarda, borra, valida, ensambla y ejecuta programas en ensamblador. Exporta e importa archivos .asm.</span><span lang="en">Create, open, save, delete, validate, assemble and run assembly programs. Export and import .asm files.</span></p>
+    </article>
+    <article>
+      <h3><span lang="es">Memoria virtual</span><span lang="en">Virtual memory</span></h3>
+      <p><span lang="es">Tabla de páginas con bits P, Dirty, R y Lock; Page Fault con swap a disco y políticas FIFO, LRU y Reloj.</span><span lang="en">Page table with P, Dirty, R and Lock bits; Page Fault with disk swap and FIFO, LRU and Clock policies.</span></p>
+    </article>
+    <article>
+      <h3><span lang="es">Teclado y LCD</span><span lang="en">Keyboard and LCD</span></h3>
+      <p><span lang="es">Cola circular de 8 B para el teclado y buffer de vídeo de 8 B para el LCD 8×1, ambos mapeados en la página 15.</span><span lang="en">8-byte circular keyboard queue and 8-byte video buffer for the 8×1 LCD, both mapped on page 15.</span></p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ VIDEOS ============ -->
+<section id="videos" class="wrap">
+  <h2><span lang="es">Biblioteca de cápsulas · 8 pares teoría + práctica</span><span lang="en">Capsule library · 8 theory + practice pairs</span></h2>
+  <p class="nota"><span lang="es">Cada vídeo dura menos de 5 minutos y tiene subtítulos CC en español e inglés (botón «CC» del reproductor). Los subtítulos se muestran en el idioma elegido arriba.</span><span lang="en">Every video is under 5 minutes and has Spanish and English closed captions (the player's «CC» button). Captions follow the language chosen above.</span></p>
+  <div id="pares" class="pares"></div>
+</section>
+
+<!-- ============ ARQUITECTURA ============ -->
+<section id="arquitectura" class="wrap">
+  <h2><span lang="es">Arquitectura en una página</span><span lang="en">Architecture on one page</span></h2>
+  <div class="dos">
+    <div>
+      <h3><span lang="es">Mapa de memoria virtual (9 bits)</span><span lang="en">Virtual memory map (9 bits)</span></h3>
+      <table>
+        <thead><tr><th><span lang="es">Rango</span><span lang="en">Range</span></th><th><span lang="es">Páginas</span><span lang="en">Pages</span></th><th><span lang="es">Uso</span><span lang="en">Use</span></th></tr></thead>
+        <tbody>
+          <tr><td><code>000h–07Fh</code></td><td>0–3</td><td><span lang="es">Código</span><span lang="en">Code</span></td></tr>
+          <tr><td><code>080h–1DFh</code></td><td>4–14</td><td><span lang="es">Datos</span><span lang="en">Data</span></td></tr>
+          <tr><td><code>1E0h–1E7h</code></td><td>15</td><td><span lang="es">Cola del teclado (8 B)</span><span lang="en">Keyboard queue (8 B)</span></td></tr>
+          <tr><td><code>1E8h–1EAh</code></td><td>15</td><td>HEAD · TAIL · COUNT</td></tr>
+          <tr><td><code>1F0h–1F7h</code></td><td>15</td><td><span lang="es">Buffer de vídeo LCD 8×1</span><span lang="en">8×1 LCD video buffer</span></td></tr>
+          <tr><td><code>1F8h</code></td><td>15</td><td><span lang="es">Cursor del LCD</span><span lang="en">LCD cursor</span></td></tr>
+        </tbody>
+      </table>
+      <p class="nota"><span lang="es">La MMU traduce los 9 bits virtuales a 8 bits físicos (00h–FFh). La página 15 (E/S) está anclada al marco 7 y no es cacheable.</span><span lang="en">The MMU translates 9 virtual bits into 8 physical bits (00h–FFh). Page 15 (I/O) is locked to frame 7 and is not cacheable.</span></p>
+    </div>
+    <div>
+      <h3><span lang="es">Ciclo de búsqueda (Fetch)</span><span lang="en">Fetch cycle</span></h3>
+      <table>
+        <thead><tr><th><span lang="es">Micro-paso</span><span lang="en">Micro-step</span></th><th><span lang="es">Señales activas</span><span lang="en">Active signals</span></th></tr></thead>
+        <tbody>
+          <tr><td>T1</td><td><code>En_PC · Ld_MAR</code></td></tr>
+          <tr><td>T2</td><td><code>En_MAR · Mem_R · Ld_MDR</code></td></tr>
+          <tr><td>T3</td><td><code>En_MDR · Ld_IR · Inc_PC</code></td></tr>
+        </tbody>
+      </table>
+      <h3><span lang="es">Jerarquía de caché</span><span lang="en">Cache hierarchy</span></h3>
+      <table>
+        <tbody>
+          <tr><td>L1I</td><td><span lang="es">1 línea × 8 B · instrucciones</span><span lang="en">1 line × 8 B · instructions</span></td></tr>
+          <tr><td>L1D</td><td><span lang="es">1 línea × 8 B · datos</span><span lang="en">1 line × 8 B · data</span></td></tr>
+          <tr><td>L2</td><td><span lang="es">4 líneas × 8 B · unificada, LRU, write-through</span><span lang="en">4 lines × 8 B · unified, LRU, write-through</span></td></tr>
+        </tbody>
+      </table>
+      <p class="nota">AMAT: L1 = 1 · L2 = 4 · RAM = 20 · Page Fault = 200 <span lang="es">ciclos</span><span lang="en">cycles</span>.</p>
+    </div>
+  </div>
+  <p><a class="btn" href="https://github.com/marcosarnez/FINAL-SIM-8-SIS131#readme"><span lang="es">Documentación técnica completa (README)</span><span lang="en">Full technical documentation (README)</span></a></p>
+</section>
+
+<!-- ============ EQUIPO ============ -->
+<section id="equipo" class="wrap">
+  <h2><span lang="es">Equipo Cochi al Horno</span><span lang="en">Team Cochi al Horno</span></h2>
+  <div class="equipo">
+    <article class="persona">
+      <div class="foto" data-iniciales="FQ"><!-- foto: assets/fernando.jpg --></div>
+      <h3>Fernando Quiroz Arias</h3>
+      <p class="rol"><span lang="es">Memoria y medios · caché, memoria virtual, E/S y vídeos</span><span lang="en">Memory &amp; media · cache, virtual memory, I/O and videos</span></p>
+      <p><span lang="es">Estudiante de Ingeniería de Sistemas en la UCB Santa Cruz. Diseñó la jerarquía de caché L1/L2, la paginación con Page Fault y la E/S mapeada del simulador, y produjo la biblioteca de cápsulas teóricas con subtítulos bilingües. Le interesa explicar el hardware de forma visual.</span><span lang="en">Systems Engineering student at UCB Santa Cruz. Designed the simulator's L1/L2 cache hierarchy, paging with Page Faults and memory-mapped I/O, and produced the theory capsule library with bilingual captions. Enjoys explaining hardware visually.</span></p>
+    </article>
+    <article class="persona">
+      <div class="foto" data-iniciales="MA"><!-- foto: assets/marcos.jpg --></div>
+      <h3>Marcos Arnez</h3>
+      <p class="rol"><span lang="es">Núcleo de la CPU · buses, micro-palabra, ensamblador e interfaz</span><span lang="en">CPU core · buses, control word, assembler and UI</span></p>
+      <p><span lang="es">Estudiante de Ingeniería de Sistemas en la UCB Santa Cruz. Construyó los buses tri-estado con detección de colisión, la micro-palabra de control, el ensamblador de dos pasadas y el tablero interactivo del simulador. Mantiene el repositorio y el flujo Gitflow del equipo.</span><span lang="en">Systems Engineering student at UCB Santa Cruz. Built the tri-state buses with collision detection, the control word, the two-pass assembler and the simulator's interactive dashboard. Maintains the team's repository and Gitflow workflow.</span></p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ RECURSOS ============ -->
+<section id="recursos" class="wrap">
+  <h2><span lang="es">Recursos</span><span lang="en">Resources</span></h2>
+  <div class="recursos">
+    <a href="https://github.com/marcosarnez/FINAL-SIM-8-SIS131"><b>GitHub</b><span lang="es">Repositorio con el código VBA</span><span lang="en">Repository with the VBA code</span></a>
+    <a href="https://github.com/marcosarnez/FINAL-SIM-8-SIS131/raw/main/simulador/SIM-8_Simulador_CPU.xlsm"><b>.xlsm</b><span lang="es">Descarga directa del simulador</span><span lang="en">Direct simulator download</span></a>
+    <a id="kanban" href="https://github.com/marcosarnez/FINAL-SIM-8-SIS131/projects"><b>Kanban</b><span lang="es">Tablero del proyecto (GitHub Projects)</span><span lang="en">Project board (GitHub Projects)</span></a>
+    <a href="https://github.com/marcosarnez/FINAL-SIM-8-SIS131/blob/main/README.md"><b>README</b><span lang="es">Documentación en español</span><span lang="en">Documentation in Spanish</span></a>
+    <a href="https://github.com/marcosarnez/FINAL-SIM-8-SIS131/blob/main/README_EN.md"><b>README_EN</b><span lang="es">Documentación en inglés</span><span lang="en">Documentation in English</span></a>
+  </div>
+  <p class="nota"><span lang="es">Para usar el simulador: descarga el .xlsm, ábrelo en Excel para Windows y pulsa «Habilitar contenido» para activar las macros.</span><span lang="en">To use the simulator: download the .xlsm, open it in Excel for Windows and click «Enable Content» to turn on macros.</span></p>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Cochi al Horno · UCB «San Pablo» Santa Cruz · SIS-131</p>
+    <p><span lang="es">Material educativo de acceso libre.</span><span lang="en">Free educational material.</span></p>
+  </div>
+</footer>
+
+<script src="videos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
