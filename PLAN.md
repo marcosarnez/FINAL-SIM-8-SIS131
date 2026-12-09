@@ -25,12 +25,12 @@ Este archivo resume qué falta del proyecto final y cómo se reparte. Está pens
 
 | Entregable | Estado | Responsable |
 |---|---|---|
-| Portal (`docs/`) | ✅ Estructura lista; faltan fotos y enlaces de YouTube | Fernando |
+| Portal (`docs/`) | ✅ Publicado; faltan fotos y vídeos prácticos | Fernando |
 | README / README_EN (SIM-8) | ✅ Escritos; faltan capturas del manual | Fernando |
-| 8 vídeos teóricos | ✅ Hechos; en subida a YouTube | Fernando |
+| 8 vídeos teóricos | ✅ Publicados en YouTube e incrustados en el portal | Fernando |
 | 8 vídeos prácticos | ⏳ Por grabar | *por decidir* |
 | Script Qiskit (par 8) | ⏳ Pendiente | *por decidir* |
-| Tablero Kanban (GitHub Projects) | ⏳ Pendiente | *por decidir* |
+| Tablero Kanban (GitHub Projects) | ✅ https://github.com/users/marcosarnez/projects/7 | Fernando |
 | Capturas del manual (`docs/assets/capturas/`) | ⏳ Pendiente | *por decidir* |
 | Fotos formales (`docs/assets/fernando.jpg`, `docs/assets/marcos.jpg`) | ⏳ Pendiente | Cada integrante |
 
