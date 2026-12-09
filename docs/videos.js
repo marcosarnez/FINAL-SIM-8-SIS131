@@ -29,25 +29,25 @@ window.PARES = [
   {
     es: "Periféricos de E/S mapeados (teclado y LCD)",
     en: "Memory-mapped I/O peripherals (keyboard and LCD)",
-    teoria:   { yt: "", es: "E/S mapeada, cola del teclado, buffer del LCD e IN/OUT", en: "Memory-mapped I/O, keyboard queue, LCD buffer and IN/OUT" },
+    teoria:   { yt: "lmLhDQXaqjo", es: "E/S mapeada, cola del teclado, buffer del LCD e IN/OUT", en: "Memory-mapped I/O, keyboard queue, LCD buffer and IN/OUT" },
     practica: { yt: "", es: "Teclado virtual → cola en RAM → LCD 8×1", en: "Virtual keyboard → RAM queue → 8×1 LCD" }
   },
   {
     es: "Directorio de programas y editor CRUD",
     en: "Program directory and CRUD editor",
-    teoria:   { yt: "", es: "Diseño de la ISA y traducción a código máquina", en: "ISA design and translation to machine code" },
+    teoria:   { yt: "Dg4dNGI3g1o", es: "Diseño de la ISA y traducción a código máquina", en: "ISA design and translation to machine code" },
     practica: { yt: "", es: "Crear, editar, guardar, borrar y ejecutar un programa", en: "Create, edit, save, delete and run a program" }
   },
   {
     es: "Metodologías ágiles: Kanban y Gitflow",
     en: "Agile methods: Kanban and Gitflow",
-    teoria:   { yt: "", es: "Kanban (WIP, lead time) y Gitflow (ramas, commits, review)", en: "Kanban (WIP, lead time) and Gitflow (branches, commits, review)" },
+    teoria:   { yt: "E1IMSGPprb4", es: "Kanban (WIP, lead time) y Gitflow (ramas, commits, review)", en: "Kanban (WIP, lead time) and Gitflow (branches, commits, review)" },
     practica: { yt: "", es: "GitHub Projects y terminal Git: ramas, PRs y merge", en: "GitHub Projects and Git terminal: branches, PRs and merge" }
   },
   {
     es: "Computación cuántica: teoría, hardware y Qiskit",
     en: "Quantum computing: theory, hardware and Qiskit",
-    teoria:   { yt: "", es: "Qubits, superposición, entrelazamiento y compuertas", en: "Qubits, superposition, entanglement and gates" },
+    teoria:   { yt: "yFb_LTLQrto", es: "Qubits, superposición, entrelazamiento y compuertas", en: "Qubits, superposition, entanglement and gates" },
     practica: { yt: "", es: "Circuito en Qiskit, AerSimulator e histograma", en: "Qiskit circuit, AerSimulator and histogram" }
   }
 ];
