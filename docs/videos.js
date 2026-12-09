@@ -12,31 +12,31 @@ window.PARES = [
     es: "Buses del sistema, buffers tri-estado y micro-palabra",
     en: "System buses, tri-state buffers and the control word",
     teoria:   { yt: "vodcoZNX58A", es: "Buses de datos, dirección y control; High-Z y micro-palabra", en: "Data, address and control buses; High-Z and the control word" },
-    practica: { yt: "", es: "Transferencias por bus: buffers activos vs High-Z", en: "Bus transfers: active buffers vs High-Z" }
+    practica: { yt: "D_Kyc-IP1qw", es: "Transferencias por bus: buffers activos vs High-Z", en: "Bus transfers: active buffers vs High-Z" }
   },
   {
     es: "Jerarquía de caché multinivel (L1I, L1D, L2)",
     en: "Multi-level cache hierarchy (L1I, L1D, L2)",
     teoria:   { yt: "M3K-W1fw1PQ", es: "Localidad, L1I/L1D de 8 B y L2 unificada de 32 B", en: "Locality, 8 B L1I/L1D and a unified 32 B L2" },
-    practica: { yt: "", es: "Un bucle en el simulador: primer Miss, Hits y Hit Rate", en: "A loop in the simulator: first Miss, Hits and Hit Rate" }
+    practica: { yt: "SGR47-Mj0D0", es: "Un bucle en el simulador: primer Miss, Hits y Hit Rate", en: "A loop in the simulator: first Miss, Hits and Hit Rate" }
   },
   {
     es: "Memoria física vs virtual y Page Fault",
     en: "Physical vs virtual memory and Page Fault",
     teoria:   { yt: "oPQikVI0sEM", es: "16 páginas de 32 B sobre 8 marcos, bits P/Dirty y swap", en: "16 pages of 32 B over 8 frames, P/Dirty bits and swap" },
-    practica: { yt: "", es: "Provocando un Page Fault: desalojo y recarga", en: "Triggering a Page Fault: eviction and reload" }
+    practica: { yt: "in9ksxPaeco", es: "Provocando un Page Fault: desalojo y recarga", en: "Triggering a Page Fault: eviction and reload" }
   },
   {
     es: "Periféricos de E/S mapeados (teclado y LCD)",
     en: "Memory-mapped I/O peripherals (keyboard and LCD)",
     teoria:   { yt: "lmLhDQXaqjo", es: "E/S mapeada, cola del teclado, buffer del LCD e IN/OUT", en: "Memory-mapped I/O, keyboard queue, LCD buffer and IN/OUT" },
-    practica: { yt: "", es: "Teclado virtual → cola en RAM → LCD 8×1", en: "Virtual keyboard → RAM queue → 8×1 LCD" }
+    practica: { yt: "i6qozBWmX5U", es: "Teclado virtual → cola en RAM → LCD 8×1", en: "Virtual keyboard → RAM queue → 8×1 LCD" }
   },
   {
     es: "Directorio de programas y editor CRUD",
     en: "Program directory and CRUD editor",
     teoria:   { yt: "Dg4dNGI3g1o", es: "Diseño de la ISA y traducción a código máquina", en: "ISA design and translation to machine code" },
-    practica: { yt: "", es: "Crear, editar, guardar, borrar y ejecutar un programa", en: "Create, edit, save, delete and run a program" }
+    practica: { yt: "64ykIc2VNM4", es: "Crear, editar, guardar, borrar y ejecutar un programa", en: "Create, edit, save, delete and run a program" }
   },
   {
     es: "Metodologías ágiles: Kanban y Gitflow",
