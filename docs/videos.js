@@ -42,7 +42,7 @@ window.PARES = [
     es: "Metodologías ágiles: Kanban y Gitflow",
     en: "Agile methods: Kanban and Gitflow",
     teoria:   { yt: "E1IMSGPprb4", es: "Kanban (WIP, lead time) y Gitflow (ramas, commits, review)", en: "Kanban (WIP, lead time) and Gitflow (branches, commits, review)" },
-    practica: { yt: "", es: "GitHub Projects y terminal Git: ramas, PRs y merge", en: "GitHub Projects and Git terminal: branches, PRs and merge" }
+    practica: { yt: "Uhmw96sI3HA", es: "GitHub Projects y terminal Git: ramas, PRs y merge", en: "GitHub Projects and Git terminal: branches, PRs and merge" }
   },
   {
     es: "Computación cuántica: teoría, hardware y Qiskit",
