@@ -28,7 +28,7 @@ Este archivo resume qué falta del proyecto final y cómo se reparte. Está pens
 | Portal (`docs/`) | ✅ Publicado; faltan fotos y vídeos prácticos | Fernando |
 | README / README_EN (SIM-8) | ✅ Escritos; faltan capturas del manual | Fernando |
 | 8 vídeos teóricos | ✅ Publicados en YouTube e incrustados en el portal | Fernando |
-| 8 vídeos prácticos | ✅ 7 de 8 publicados | *por decidir* |
+| 8 vídeos prácticos | ✅ 7 de 8 publicados. | *por decidir* |
 | Script Qiskit (par 8) | ✅ `cuantica/circuitos_cuanticos.py` | Fernando |
 | Tablero Kanban (GitHub Projects) | ✅ https://github.com/users/marcosarnez/projects/7 | Fernando |
 | Capturas del manual (`docs/assets/capturas/`) | ⏳ Pendiente | *por decidir* |
