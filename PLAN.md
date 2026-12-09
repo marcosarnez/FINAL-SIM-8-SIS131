@@ -25,14 +25,14 @@ Este archivo resume qué falta del proyecto final y cómo se reparte. Está pens
 
 | Entregable | Estado | Responsable |
 |---|---|---|
-| Portal (`docs/`) | ✅ Publicado con los 16 vídeos; faltan fotos | Fernando |
+| Portal (`docs/`) | ✅ Publicado con los 16 vídeos y las fotos del equipo | Fernando |
 | README / README_EN (SIM-8) | ✅ Escritos; faltan capturas del manual | Fernando |
 | 8 vídeos teóricos | ✅ Publicados en YouTube e incrustados en el portal | Fernando |
 | 8 vídeos prácticos | ✅ 8 de 8 publicados e incrustados en el portal | Marcos (1–6) · Fernando (7–8) |
 | Script Qiskit (par 8) | ✅ `cuantica/circuitos_cuanticos.py` | Fernando |
 | Tablero Kanban (GitHub Projects) | ✅ https://github.com/users/marcosarnez/projects/7 | Fernando |
 | Capturas del manual (`docs/assets/capturas/`) | ⏳ Pendiente | *por decidir* |
-| Fotos formales (`docs/assets/fernando.jpg`, `docs/assets/marcos.jpg`) | ⏳ Pendiente | Cada integrante |
+| Fotos formales (`docs/assets/fernando.jpg`, `docs/assets/marcos.jpg`) | ✅ En el portal | Fernando |
 
 ## Cómo completar cosas en el portal
 - **Vídeo publicado:** en `docs/videos.js`, pega el ID de YouTube en el campo `yt` del par correspondiente. El ID es lo que va después de `youtu.be/` o de `watch?v=`.

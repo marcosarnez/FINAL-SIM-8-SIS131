@@ -96,7 +96,7 @@ th { background: var(--navy); color: var(--oro); }
 .equipo { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
 .persona { background: var(--panel); border: 1px solid var(--borde); border-radius: var(--radio); padding: 22px; text-align: center; }
 .foto { width: 140px; height: 140px; margin: 0 auto; border-radius: 50%; border: 4px solid var(--oro); background: var(--navy) center / cover no-repeat; display: grid; place-items: center; }
-.foto:empty::after, .foto:not([style])::after { content: attr(data-iniciales); font-size: 2.6rem; font-weight: 800; color: var(--oro); }
+.foto:not([style])::after { content: attr(data-iniciales); font-size: 2.6rem; font-weight: 800; color: var(--oro); }
 .persona h3 { color: var(--texto); font-size: 1.3rem; margin-bottom: 2px; }
 .rol { color: var(--oro); font-weight: 600; margin-top: 0; }
 .persona p:last-child { color: var(--suave); text-align: left; }
