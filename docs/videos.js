@@ -48,6 +48,6 @@ window.PARES = [
     es: "Computación cuántica: teoría, hardware y Qiskit",
     en: "Quantum computing: theory, hardware and Qiskit",
     teoria:   { yt: "yFb_LTLQrto", es: "Qubits, superposición, entrelazamiento y compuertas", en: "Qubits, superposition, entanglement and gates" },
-    practica: { yt: "", es: "Circuito en Qiskit, AerSimulator e histograma", en: "Qiskit circuit, AerSimulator and histogram" }
+    practica: { yt: "svkltpOnGFM", es: "Circuito en Qiskit, AerSimulator e histograma", en: "Qiskit circuit, AerSimulator and histogram" }
   }
 ];
